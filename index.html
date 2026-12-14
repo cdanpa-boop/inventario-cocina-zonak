@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>Inventario de Cocina — ZONA K</title>
+<link rel="stylesheet" href="inventario.css">
+</head>
+<body data-theme="light">
+
+<header>
+  <div class="brand">
+    <span class="mark">ZONA <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJIAAACJCAYAAADHamHWAAASRUlEQVR4nO2de5RVVR3HPwMDA4wTCIOISQpkFqVmSSaSmvaCcFVmZlq2FLWyxAp7aZpWppn2sNQCFZdEYj4jIS3EZ/HGFySoCYigoODgSDA8++N7bnOZuee1z77nnnPv/qx11zD3nrP3Ze7v7v3bv2fd3FsOxFGT9AH6Az2BHcAmYB3wX5PB6q29rdJ0BxqALt7v29EbdlSOJuAjwNeA4UigQJ/LI8CfgHuAN+MM2iX8EiOOAiYBq4E3gBbv8SYwq0xzOsJpBmYCdwG7gG8DhwHvA8YBdcBNwN3AQXEGrivD1nY98NWQayYDp9me2BFIE7Ac6AcMAl7yue5DSJgagBOABVEGt70inUQ0AfkScIHluR3BXA00olXnFWAe8DLQ6v2cBYwGHgU+jYTuyqiD2xakDwC9Il67l+W5Hf4cBpwFnOz9/k6kH20H/gzcB4wApqOFYAlwM7A38OUoE9gWpANiXNtseW6HP0cCbcBfvN83ez+nAt8FTge+CWwDDvFeewB4CvhMlAlsClIzMDjG9W+1OLfDn97AMODhEq/1Qocg0CLQDW11oIPSKmBolElsHv9PIp6mfwAS5J0W34OjM92BPYE1Rc9t836eA4zxrtkbbW03e6/tAF5HghiKDUF6K3AicInBfQ20L7O1zjDgDOBQYAOwECnEczA0EnpsR3/jvkXPdfN+rgUeQsLyKXSi61F0XQPtK1QgpoL0DuB4pKANQ8qbCb1xglSPjINnsfuKfiLwKvAMMA2dukx4HVjhjV+gq/fzHuByJKir0K4yAliKvuhvA/4TZRITQapHmv4hYRdGYBA6itYq7we+BZzq83p/73EU+rJegIQrLnOAHwJHALOLnl8KrPT+fS869g/0fj8CCfakKBOYKNtfwI4QQURFrgppQqekyfgLUUfORIZCEx4DZgC/QlvcS97vxQr4AmRMnoc+l5OQV2JqlAlMBOkcg3v86Bt+SdXxIeAa9KG+K+a9Y5AeE5dW4Ap0qr4aGAKMBR4vumY98FtgK3AR8HZgovd8KHG3ti7AB2PeE8QOi2Nlnf7I5fAT79+m9CHih9uBfyLf2iVI/7kBrUwt6BTXHzgYKd0D0JZ2a9TB4wrSqJjXhxHLw5xjDkdO0VMsjNWS4N4pwLPI9fEL4DV0cqtDgtTHe/18YjrX4wrS2TGvD+M1y+NljX5oC/kxOkon5VrMVqNi5gMfRqftkbRvrzOQNfvfJoPGEaQGtG/aZJXl8bLESOAydOJKyha0LV1vYawC/8ZQaEoRR9luQye2521Njszw1UZ34GLkRbchRDORmcSmEFkn7qntKeTauNjS/NXoHpkIXGpprHHAR8mBCmDqtLXx7XiF6hOkq7ATsPco0l1+a2GsVDAVpLAIyCgspXrcIycAzwHjLYz1e+BY9PfJDaa+tu9YmHsJ+V+RhqGtbISl8eYgQ+V2S+OlhokgjQTeYmHuXH3jSlAP3Im5w7oU1yA7Tu6IKkhNyIbUinwwNpgdfknmOBQZ8noi6/B+Fse+Fnnjc0kUQWpE9pBzLc47GcXb5Inj0TY2oAxjPwD8khzrjFEE6W1EDACPyNXAzy2OV24Go2P4WLQy2+afwPeBF8owdmpEEaQe2NGJXkEOy+ssjJUGA9A2fjra0srBIiSki8o0fmpEESQbCQIPAD8jH1m2vdE2dgr2ndTFPIH0ztwLEaQjSA+hb3Ue/Goj0BZ2Rpnn2YmSRBeXeZ7UiCJISRME7iL7QlSICByHsilM2EznIHs/vkgVCRFEW226hV8SSJykybRpREH2t6Ot11SI5nrjjGb3qMNSbCFGwFheiCJISeNoTgH2TThGOXgPcCMSIlNlej3wdbQlzkACNT/knj8YzpVpoghSj/BLAumH7EZ7JBzHFo3ouP008PkE49yCTAPXsburJ2xF+l2COTNLFEHqaWGeY4A7LIyTlFEoTvnyBGMsQXHrX6Z08uBC2lN8itkMfAK78VyZIYogdQ2/JBIfR8t/JWj25p5Be4UyE85HW+LcgGuG0lnhfgTpX/cnmDvTRBGkFRbnG4W2lbToilafV0lmE3oQGWX9sl17otCaNUiRLraAjweORjliVUsUQZoNfMXinEdaHCuIM1FxzaSCexmKD/LLgZ+AUp6vpz1LtcCNyIdW9UQ1Nk5A8do2SGpOCONY5L+aSLIEzNeQveeHAdecw+459cUsI18+xUTEMTZORaaAmxPOGakogQFDUYZoUgfzUpQaPZ3wLIuRAa/dg6Ima4K4VuupJBekUieaJHQHvodcG6bxQW2oMMZdKPd9TfDl/8cvGuAFIubMVwtxBakNhYEmcZtsSHBvR05G+V7DDe//F/rA56DVJ24NcL+tczpyytYMpmVtkrAu4f2gFOjzUH1DE4PpvWj1eYxk20+pUocr0OpWU5S78n8p/Oo7R2EgUoDPRUmDcfkbcon8heQrYwOdT2kgy/VjCcfOHZUQpOWG952G9CCT7NUnkZtmMnZWRNCqWGqOGyyNnysqIUivx7x+BCpGZVKXqRUZCH+DxTx3jxZkse6BEhonIfdJTRJXkNIUvP2Bz6JtzOQ09gBK75lm8T0V8xTaZluIWLCzmokrGI0J51sW4Zo9kV/uXMwSD9eiVOc0sjKyHrCXGnEFKWkSwBMBr3VHLSjGAZ8zHP82VMDhGcP7HYbEFaQ4lf1L4ec1Pxj5xEzdMC8iHWq64f2OhESNkCw0oDkxwVyv0DnE9L0o7flJzIXoB0iHckJUQYIE6QDk+d+C9I6LMcu23YX8XwNpr6n9RXR6exxV8jDhQZR7doXh/Q6LBG1tQ9i9gq1J8aj1qO3lE8C7gR9hrv8U2IDyzv6VcByHRYIEaQeKRU6S19YPxeQ0o9TvpFyIsj0cGSNIkLYiJ2bSfPf3Jbwf1JhuHDUUlpE3glabNirfEfsllOkxCidEmSZsRUrS3ikpV6HITCdAOSBIkLahE1va3Idyxe5HwuzIAWGC1JbWG0FRAdejNgdRIxQdGSGKsl1OdiDb0n0ohLfm4niqhUoJUgvKEVuFqv/PIv8VbmuaSmxtz6MW4XeXYWxHhUhbkB5EztW8l0Z2dCBIkLYDGy3OdSt2+pU5MkiYQdLWivRTnBBVNWErUlJeRJ2hp1gYy5FhggSpN6pub8pyFL9UFVVbHcEEbW0jUB94U+bghKhm8BOkg9GWlISPoNbkjhqglCA1oZbeSVtH9Qe+kXAMR07oKEjdgV+jnHobfBKlFjmqnI6CdBF2q943ogzU0y2O6cggxYL0HYKrk5kyEBWuWkR5e3s4KkhBkE5Gq1E5OZQqLVbukCA1ocqr5ehF1pFB2O266MgIXZAyfFiKczrluwqpp3xN7fy4CNUW2oTqSbag4LZ1qJLsGtKNzHRYoB77dYPC2JfOJ8MtSIBWItfKKhRqMgt7hbEcZaQeOVSHo5qMlaIHyuwdAny46PkJKLffZgFTRxkonNq+iVKyt1XurZTkbJTb373Sb8QRTLEd6RLUTyNr3/6zUAELR4bpGEZyEypj93uStV+wzYUoWfOPqIpJG2pYsw07cVOOhNTNveXAUs+fA1yb8nuJw2qU5dIVhQOvA55FhbzmoTYVLrkyRfwEqR9KVkxagqaSzEdx4neiSE1HGfGLR1qPVqRK5v4nZTgqSLoSFfuaiep0p2HBrzmCIiQfAX6R1htJgeNQMfU30Lb3c8y6BzhKECRIu1Ct6l0pvZc06YaSNF9EvXbTdBFVJWHV2N4B1KXxRirIZ5E+tRRVQRkN9KroO8ohQVkkh5M8bjtPHOg9voZOgc8gAZuNOlKurdxbyz5+gtQPldobkuJ7yRJ7eY+jkR9wJWrmtwD1HXkYZ17YDT9BGoPdzNhtaOs4yOKYadGD9tVqFLL8L0PO7ofQoaTmzQt+gjTU8jzjUTnj84AvxbjvflRHcqzl95OEvsAR3uN0FEI8r+hRk+0r/ATJZujGrajJDLTrH+MI77Y9BXn+X0bJlqOQDeiYontbkEunUsf4LujEdxjyBixC29/T3mMpNaJb+Vm2P47aaZo0sdmAYopagYUoTrtjQdGxSJEv1sFa0OqzGq1ek+jcfag3OlkVtt0z0Id1Hqp+myVeRSvUYuSyeQ7VhlpNFZpU/FaktUjBjKvTFIpGzCC4wd+NqN/ZGCQcL6A/+GKCV8ONyLY1ADU1nuQ9vw61Tk9Sq8A2/VFe3ye939vQCXA2Eqhn0d9rFVUgWH6C1IbZqeQ5dKKJ0iVyvveIy03eo5j/oBUtS4LUkQa0LR9T9Nwj3mMBEqyXyGkTQT9B2gOtFHHZTOX8cwtQv5M8cRTtPXq3oX5zd6L/S662QD/Ldg+gp8F4hVihNNgXrUB90TbyK+B7SC8rLmw6E3VgOgl9UFktetoNdY26G/XG/R3yDzZX8k1FxW9F6oqEKS6tpNN24pfAtzo8NwFlqFyJviD70R63VOB2lAx6BRK6rPIWdAosNIR+GsVarUYG0heRrpiZE6GfIO3CbFlNY38fRGchgvaUJtCqE9QW/vtIUZ+JVrbC/RNQD7l9UIuxg4FDiu5b5D0OQFbvtDiI0gef+Sg8uuJ1qPwEaStmW1RDgvcSFb8yggtjjrMMCeWZ6O9wG7sfEq7rcH09ncN6T0Srm20DblSGo//3RLTCRjnklAU/HakNxe3E5Wj0bS0Xx1O6eNddmDcCvAHFqId9CKViw+8A3o4c3Lcbzm+Ds9CJ73zaIxf2QQIet2+xEX6TbMIsm+RQpCCWo6NRE/rmleIOlKVbKeYhZX4g6tM7FOk5vZCuuS8qo1jOFbsXCkQsFYw4A+mOD5drcj9BasV8mTwOuUVs1ugGuUsG+LyWlRSql71HMV3Q3/ld6P9QCQv8aO+xBC0Sg9GB6j6kF/oJWH/kfTgQmYNWoJCaTn9vP0HagXmy5LFoi5tmeH8pjkQfgh9ZPiLvRDrnk0gfuw7pZm+gw8EgpGulIWAd7WynoO7mi5CzeSOwJ7A/ah3bG5mBiuVkE4p8+DsKqXkQ2Bq0f5r2su2LhMmWIDUTXrspL6Vy3kSW7GLmAv9AK8MJKDqi2Me5Glnul6GVoBlFHSTpNVxMHfB+7xGFRqTkD0fG5yXAqX6C1I1k+/lHgfcg31lSRhNeCsfECp8lNqKCGXOBe9AqtQOpF2uR/rcOCWID0glPQ6tJJemFBGp/P0GqI5m2Pwz9Jy9MMAZodRsT4bqWhPNkhU3IthVEG9Jt5gN/BT6GbF5DCQ/NKRctQTpSUk4GJpOsE1IzUlLDqLhBrgKsR4eaqaiT+VAUHrwn0Md7NHk/+3o/C6/Z2hZb0WlwcdCqk9QnNQRZoL+SYIythK82NyOFr1bZhYySfgbZJvSFbKZd0PZAJok+3u9NqOJLHe3d1VvRVrrVe60nOun1RrvV68B0vL57foK0EzuNkc9GPqE/G96/Ah1NR/q8vhl9I1wgvj+t3iPIZZQYvyVuLfYaFF+JrKwm1BMsJD+lRmOks4afIO1CgVY22A8JU1wOR4UsLg24pmOAm6NCBCldNr/ppyLlOwp7AD9BAf9nBlw3FnnsHRkgSJCex9wRWoprCK8E0gX4DeEdCKbhVqNMESZI/7A4V3/knQ7ix4T3QnkU+JSVd+SwRpg9wYZlupiBAa99GhVFDaKVdAPKHBEJs14vR6b5vQzHvxeFWLQhm8QNPtc1ojSmxoCx2pBtKjcB8bVEmCA9j9Km46RZF1gDXEW0GJjxyGcTxHFUNubIEUCYIG1E3moTQdqb9njoIPahc27/ZuBy5Pl+J/AYioNxZJQojtklhmN3Qcf+Wwl2t3wVxb4UMwW4zLuvDredZZ4ozrvnUGaFCaNQLLNf45zuKByimJdRDHZB+JwQ5YAogrQB1QEy5QSUPToRBe8Xr4Jfp3NQ2hakmDtyRBRB2kly7/pgZKW+DcXSXID0rlLxSoNRjI0jR0QNXrNlT+qJTl/HhVxXqTwxhyFRA5xeQzahNFiLwk0dOSKqILXin1Nmk+XANzCPX3JUiDghl9NQ6Gy5WIr0qDvKOIejTMSN3T0NBZPZDt9YiJIFZlke15ESJkHgF2G3MtpcVH3/CYtjOlLGNJtgJ4rFTsolKJVmpYWxHBUkSe7a3wk/xhezGFVVW4IKcNqKCXdkgCSCdCUKLxkf4drFaOVJo5qbowIkTZQ7n/Cq/HOAETghqmpsZFzehHL9S+k5DyH/Wi5L/jqiYyt1dyY6vk9BpoHH0Zb3OVwwWk1gsyzcbKQL9UVhsS5VqIb4H5BDqresLFAlAAAAAElFTkSuQmCC" alt="K"></span>
+    <span class="eyebrow">· Control de Cocina</span>
+    <div class="theme-toggle" id="themeToggle">
+      <button type="button" data-theme-btn="dark">Oscuro</button>
+      <button type="button" data-theme-btn="light">Claro</button>
+    </div>
+  </div>
+  <h1>Inventario de Cocina</h1>
+  <div class="subtitle">
+    Elige el formato que vas a contar. Cada formato guarda su propio conteo en este dispositivo,
+    así que puedes avanzar en uno sin borrar los otros.
+  </div>
+</header>
+
+<main class="formats">
+  <a class="format-card" href="decadal.html" data-key="zonak_cocina_decadal_estado_v1" data-n="242">
+    <h2>Decadal</h2>
+    <p>Carnes, embutidos, fruver, lácteos, pescados, pollos, postres y demás productos que se cuentan cada diez días.</p>
+    <div class="fc-count">242 productos</div>
+    <div class="fc-progress"><i></i></div>
+    <span class="fc-go">Contar decadal →</span>
+  </a>
+  <a class="format-card" href="viveres.html" data-key="zonak_cocina_viveres_estado_v1" data-n="127">
+    <h2>Víveres</h2>
+    <p>Abarrotes, especias, pastas secas, salsas, aceites, vinagres y licores de cocina.</p>
+    <div class="fc-count">127 productos</div>
+    <div class="fc-progress"><i></i></div>
+    <span class="fc-go">Contar víveres →</span>
+  </a>
+  <a class="format-card" href="semielaborados.html" data-key="zonak_cocina_semielaborados_estado_v1" data-n="104">
+    <h2>Semielaborados</h2>
+    <p>Salsas, bases, masas, cordiales, cremas y preparaciones de producción propia.</p>
+    <div class="fc-count">104 productos</div>
+    <div class="fc-progress"><i></i></div>
+    <span class="fc-go">Contar semielaborados →</span>
+  </a>
+</main>
+
+<script>
+{
+  const THEME_KEY = 'zonak_cocina_tema_v1';
+  const tt = document.getElementById('themeToggle');
+  const setTheme = t => {
+    document.body.setAttribute('data-theme', t);
+    tt.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.themeBtn === t));
+    try{ localStorage.setItem(THEME_KEY, t); }catch(e){}
+  };
+  let t = 'light';
+  try{ const s = localStorage.getItem(THEME_KEY); if(s === 'dark' || s === 'light') t = s; }catch(e){}
+  setTheme(t);
+  tt.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setTheme(b.dataset.themeBtn)));
+
+  // Avance de cada formato, leído del conteo guardado en este dispositivo
+  document.querySelectorAll('.format-card').forEach(card => {
+    let total = Number(card.dataset.n), counted = 0;
+    try{
+      const cats = JSON.parse(localStorage.getItem(card.dataset.key) || 'null');
+      if(Array.isArray(cats)){
+        total = 0;
+        cats.forEach(c => (c.items || []).forEach(it => { total++; if(it.counted || it.qty > 0) counted++; }));
+      }
+    }catch(e){}
+    card.querySelector('.fc-count').textContent = counted ? `${counted} de ${total} contados` : `${total} productos`;
+    card.querySelector('.fc-progress i').style.width = (total ? counted / total * 100 : 0) + '%';
+  });
+}
+</script>
+</body>
+</html>
