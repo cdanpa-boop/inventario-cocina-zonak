@@ -5,5 +5,5 @@
 // Mientras API_URL esté vacía, la página funciona sola (conteo en el dispositivo + Exportar Excel).
 window.ZK_CONFIG = {
   API_URL: "",
-  SHEET_URL: ""
+  SHEET_URL: "https://docs.google.com/spreadsheets/d/1aMp6Zanwd0KaMGSGvKD5EvUS-oAy9kvpJyA0qcPVvZQ/edit"
 };

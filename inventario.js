@@ -438,7 +438,7 @@ function readCachedConfig(){
 let configLoading = false;
 function loadRemoteConfig(manual){
   if(!API){
-    setSync('warn', 'Página aún sin conectar a la hoja de Drive: se usa la lista de productos incluida en la página. El conteo se guarda en este dispositivo y se puede exportar a Excel.');
+    setSync('warn', 'Página aún sin conectar a la hoja de Drive: se usa la lista de productos incluida en la página. El conteo se guarda en este dispositivo y se puede exportar a Excel.' + sheetLink());
     if(manual) alert('La página aún no está conectada a la hoja de Google: falta la URL del Apps Script en config.js.');
     return Promise.resolve();
   }
