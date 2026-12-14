@@ -97,7 +97,6 @@ function saveState(){
 
 const catsEl = document.getElementById('categories');
 const summaryEl = document.getElementById('summary');
-const fmtProgressEl = document.getElementById('fmtProgress');
 const emptyMsg = document.getElementById('emptyMsg');
 
 function parseEntry(val){
@@ -371,13 +370,6 @@ function updateSummary(){
     <div class="cell"><div class="num">${t.total}</div><div class="lbl">Productos</div></div>
     <div class="cell"><div class="num">${t.counted}</div><div class="lbl">Contados</div></div>
     <div class="cell"><div class="num">${t.total - t.counted}</div><div class="lbl">Sin contar</div></div>`;
-  fmtProgressEl.innerHTML = FORMATOS.map(f => {
-    const c = fmtCounts(f.id);
-    const pct = c.total ? Math.round(c.counted / c.total * 100) : 0;
-    return `<button type="button" class="fp" data-fmt="${esc(f.id)}" title="Ir a ${esc(f.nombre)}">
-      <span class="fp-top"><span class="fp-name">${esc(f.nombre)}</span><span class="fp-num"><b>${c.counted}</b> / ${c.total}</span></span>
-      <span class="fp-bar"><i style="width:${pct}%"></i></span></button>`;
-  }).join('');
   document.getElementById('fCounted').textContent = t.counted;
   document.getElementById('fTotal').textContent = t.total;
   const us = Object.keys(t.units).sort();
@@ -394,19 +386,6 @@ function scrollBelowControls(el){
   const y = el.getBoundingClientRect().top + window.scrollY - (bar ? bar.offsetHeight : 0) - 12;
   window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
 }
-
-// Tocar el avance de un formato lleva a su sección
-fmtProgressEl.addEventListener('click', e => {
-  const b = e.target.closest('.fp');
-  if(!b) return;
-  let head = document.getElementById('fmt-' + b.dataset.fmt);
-  if(!head){
-    searchEl.value = ''; groupFilter = ''; markGroupBar();
-    render();
-    head = document.getElementById('fmt-' + b.dataset.fmt);
-  }
-  if(head) scrollBelowControls(head);
-});
 
 searchEl.addEventListener('input', render);
 document.querySelectorAll('#statusToggle button').forEach(btn => {

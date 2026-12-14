@@ -857,32 +857,6 @@
   .formato-head .fh-sub{font-family:var(--font-mono);font-size:12.5px;color:var(--ink-dim);}
   .formato-head .fh-sub b{color:var(--ink);}
   #categories > .formato-head:first-child{margin-top:24px;}
-  .fmt-progress{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
-    gap:10px;
-    margin-top:10px;
-  }
-  .fmt-progress .fp{
-    display:flex;
-    flex-direction:column;
-    gap:7px;
-    background:var(--summary-cell-bg);
-    border:1px solid var(--summary-cell-border);
-    border-radius:8px;
-    padding:10px 14px;
-    color:var(--summary-label-color);
-    font:inherit;
-    text-align:left;
-    cursor:pointer;
-  }
-  .fmt-progress .fp:hover{border-color:var(--header-subtitle-strong);}
-  .fmt-progress .fp-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;}
-  .fmt-progress .fp-name{font-size:11px;text-transform:uppercase;letter-spacing:.08em;}
-  .fmt-progress .fp-num{font-family:var(--font-mono);font-size:12.5px;}
-  .fmt-progress .fp-num b{color:var(--header-subtitle-strong);font-size:15px;}
-  .fmt-progress .fp-bar{display:block;height:5px;border-radius:4px;overflow:hidden;background:var(--summary-cell-border);}
-  .fmt-progress .fp-bar i{display:block;height:100%;background:var(--header-subtitle-strong);}
   .cat-body > .bodega-head{margin:14px 16px 4px;}
 
   /* --- Botones de grupo (parte superior) --- */
