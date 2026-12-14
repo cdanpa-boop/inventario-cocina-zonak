@@ -2,93 +2,11 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<title>Inventario de Víveres — ZONA K</title>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-<link rel="stylesheet" href="inventario.css">
+<meta http-equiv="refresh" content="0; url=./">
+<title>Inventario de Cocina — ZONA K</title>
 </head>
-<body data-theme="light">
-
-<header>
-  <div class="brand">
-    <span class="mark">ZONA <img src="data:image/png;base64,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" alt="K"></span>
-    <span class="eyebrow">· Control de Cocina</span>
-    <a class="back-link" href="./">← Formatos</a>
-    <div class="theme-toggle" id="themeToggle">
-      <button type="button" data-theme-btn="dark">Oscuro</button>
-      <button type="button" data-theme-btn="light">Claro</button>
-    </div>
-  </div>
-  <h1>Inventario de Víveres</h1>
-  <div class="subtitle">
-    Cada producto se cuenta en <b>su unidad</b> (KG, UND, POR, L…). Escribe la cantidad y toca <b>+</b> para sumarla
-    (o <b>−</b> para restarla); si dejas la casilla vacía suma o resta 1. Si no hay nada del producto toca <b>Sin existencia</b>.
-    Los productos y sus unidades se administran en la pestaña <b>Viveres</b> de la hoja de Google Drive.
-  </div>
-  <div class="meta-info" id="metaInfo"></div>
-  <div class="sync-status" id="syncStatus"><span class="dot"></span><span id="syncText">Cargando productos…</span></div>
-  <div class="summary" id="summary"></div>
-</header>
-
-<div class="controls">
-  <div class="mode-toggle" id="statusToggle">
-    <button type="button" data-status="all" class="active">Todos</button>
-    <button type="button" data-status="pend">Sin contar</button>
-    <button type="button" data-status="done">Contados</button>
-  </div>
-  <input id="search" type="text" placeholder="Buscar producto o código…">
-  <select id="catFilter"><option value="">Todas las categorías</option></select>
-  <button class="btn ghost" id="expandAll">Expandir todo</button>
-  <button class="btn ghost" id="collapseAll">Colapsar todo</button>
-  <button class="btn danger" id="resetAll">Limpiar conteo</button>
-  <button class="btn ghost" id="reloadConfig">↻ Actualizar desde la hoja</button>
-  <button class="btn ghost" id="exportXlsx">Exportar Excel</button>
-  <button class="btn primary" id="sendInv">Enviar inventario</button>
-</div>
-
-<div id="categories"></div>
-<div class="empty-msg" id="emptyMsg" style="display:none;">No se encontraron productos.</div>
-
-<div class="footer-bar">
-  <div class="stat">Productos contados: <b id="fCounted">0</b> / <span id="fTotal">0</span></div>
-  <div class="stat" id="fUnits">Aún no hay cantidades</div>
-</div>
-
-<div class="config-overlay" id="metaOverlay" style="display:none;">
-  <div class="config-panel" style="max-width:420px;">
-    <div class="config-header">
-      <h2>Datos del conteo</h2>
-      <button class="btn ghost" id="metaCancel" style="display:none;">✕ Cancelar</button>
-    </div>
-    <div class="config-note">Registra la fecha del inventario y quién lo está realizando antes de empezar a contar.</div>
-    <div class="add-product-form">
-      <label for="metaFecha">Fecha del inventario *</label>
-      <input type="date" id="metaFecha">
-
-      <label for="metaResponsable">Responsable *</label>
-      <input type="text" id="metaResponsable" placeholder="Nombre de quien realiza el conteo">
-
-      <div class="add-product-error" id="metaError" style="display:none;"></div>
-
-      <button class="btn primary" id="metaSubmit" style="margin-top:16px;width:100%;">Guardar y continuar</button>
-    </div>
-  </div>
-</div>
-
-<script src="config.js"></script>
-<script>
-const INV = {
-  id: 'viveres', nombre: 'Víveres', hoja: 'Viveres',
-  separadorLetra: true,
-  archivo: 'inventario_viveres_ZONAK',
-  claves: {
-    estado: 'zonak_cocina_viveres_estado_v1', meta: 'zonak_cocina_viveres_meta_v1',
-    config: 'zonak_cocina_viveres_config_v1', envio: 'zonak_cocina_viveres_envio_v1'
-  }
-};
-const DATA = [{"name": "VÍVERES", "items": [{"code": "400122", "name": "ACEITE COCINA QUALITY FRY X 20 LT", "unidad": "UND"}, {"code": "200252", "name": "ACEITE DE OLIVA PET 5 LT", "unidad": "UND"}, {"code": "202417", "name": "ACEITE DE TRUFA 100", "unidad": "UND"}, {"code": "400884", "name": "ACEITE VEGETAL LT UND X 2600", "unidad": "L"}, {"code": "202487", "name": "ACEITUNAS BOTIJA 1000GR", "unidad": "UND"}, {"code": "400780", "name": "ACEITUNAS DESHUESADAS KG", "unidad": "KG"}, {"code": "300193", "name": "ACHIOTE", "unidad": "KG"}, {"code": "400135", "name": "ACIDO CITRICO", "unidad": "KG"}, {"code": "300203", "name": "AJI FRASCO X 500 GR", "unidad": "UND"}, {"code": "400140", "name": "AJI JALAPEÑO TAJADO X 2,89 KG", "unidad": "UND"}, {"code": "400669", "name": "AJI PANCA SECO", "unidad": "KG"}, {"code": "300600", "name": "AJINOMOTO", "unidad": "KG"}, {"code": "400144", "name": "ALCAPARRA VINAGRE X 300", "unidad": "UND"}, {"code": "400146", "name": "ALMENDRA EN PEPA", "unidad": "KG"}, {"code": "400703", "name": "ANCHOAS X KG", "unidad": "KG"}, {"code": "400153", "name": "ANIS ESTRELLA", "unidad": "KG"}, {"code": "202440", "name": "ARBORIO RICE 5 KG", "unidad": "UND"}, {"code": "400904", "name": "AREPAHARINA DE CHOCLO", "unidad": "KG"}, {"code": "400155", "name": "AREPARINA", "unidad": "UND"}, {"code": "400157", "name": "ARROZ DIANA X 10 KG", "unidad": "UND"}, {"code": "400158", "name": "ARROZ DOÑA PEPA X 10 KG", "unidad": "UND"}, {"code": "400755", "name": "ATUN ISABEL X 104 GR DRENADO", "unidad": "UND"}, {"code": "400163", "name": "ATUN VENTRESCA", "unidad": "UND"}, {"code": "400167", "name": "AZAFRAN X 28 GR", "unidad": "UND"}, {"code": "400170", "name": "AZUCAR BLANCA MANUELITA X 2.5 KG", "unidad": "UND"}, {"code": "400173", "name": "AZUCAR MORENA X 2.5 KILOS", "unidad": "UND"}, {"code": "400174", "name": "AZUCAR PULVERIZADA LEVAPAN", "unidad": "KG"}, {"code": "400176", "name": "BICARBONATO DE SODIO", "unidad": "KG"}, {"code": "201166", "name": "BRANDY COCINA X 750", "unidad": "BT"}, {"code": "201166", "name": "BRANDY COCINA X 900", "unidad": "BT"}, {"code": "400756", "name": "CACAO TOGO", "unidad": "KG"}, {"code": "212866", "name": "CAFE ILLY DESCAFEINADO EN GRANO X 1500", "unidad": "UND"}, {"code": "201021", "name": "CAFE ILLY NORMAL EN GRANO 3000", "unidad": "UND"}, {"code": "400183", "name": "CAFE MOLIDO (PERSONAL)", "unidad": "UND"}, {"code": "400185", "name": "CALDO RICO", "unidad": "UND"}, {"code": "400187", "name": "CANELA EN ASTILLAS X 500 GR", "unidad": "UND"}, {"code": "400188", "name": "CANELA MOLIDA", "unidad": "KG"}, {"code": "400973", "name": "CASCARILLA DE CACAO", "unidad": "KG"}, {"code": "400194", "name": "CEREZAS MARRASQUINO X 290 GR", "unidad": "UND"}, {"code": "400972", "name": "CHOCOLATE DISIDENTE HERENCIA 10", "unidad": "KG"}, {"code": "400200", "name": "CHOCOLATE MISTERIO LUCKER X 2500", "unidad": "UND"}, {"code": "300033", "name": "CHOCOLATE SEMIAMARGO", "unidad": "UND"}, {"code": "400204", "name": "CILANTRO EN SEMILLA x 454", "unidad": "UND"}, {"code": "400206", "name": "CLAVO OLOR EN PEPA x 454", "unidad": "UND"}, {"code": "400218", "name": "COLOR EL REY x 454", "unidad": "UND"}, {"code": "400220", "name": "COMINO EN PEPA x 454", "unidad": "UND"}, {"code": "400799", "name": "CREMA DE COCO DROMEDARIO x LITRO", "unidad": "KG"}, {"code": "400234", "name": "CURRY EN POLVO X 454", "unidad": "UND"}, {"code": "400243", "name": "DURAZNOS EN LATA X 470", "unidad": "UND"}, {"code": "400248", "name": "EXTRACTO CEREZA", "unidad": "KG"}, {"code": "400254", "name": "FRIJOL BOLA ROJA", "unidad": "KG"}, {"code": "400264", "name": "GARBANZO", "unidad": "KG"}, {"code": "400270", "name": "GOTAS ANGOSTURA X 200ML", "unidad": "UND"}, {"code": "400273", "name": "HARINA DE MAIZ AMARILLA", "unidad": "KG"}, {"code": "400697", "name": "HARINA DE TRIGO KG", "unidad": "UND"}, {"code": "400278", "name": "HONGOS FUNGI X KG", "unidad": "UND"}, {"code": "300080", "name": "HUEVOS", "unidad": "PTE"}, {"code": "400283", "name": "INSTACREAM SOBRES X 200", "unidad": "UND"}, {"code": "200529", "name": "JEREZ DON GERARDO", "unidad": "BT"}, {"code": "400287", "name": "JUGO DE TOMATE", "unidad": "KG"}, {"code": "300922", "name": "LENTEJA BELUGA", "unidad": "UND"}, {"code": "400297", "name": "LENTEJAS", "unidad": "UND"}, {"code": "400894", "name": "LYCHE EN LATA", "unidad": "UND"}, {"code": "400300", "name": "MAIZ TIERNO EN LATA", "unidad": "UND"}, {"code": "400301", "name": "MAIZENA BOLSA X 5 KILOS", "unidad": "UND"}, {"code": "400980", "name": "MASA PARA PANCAKES AUNT JEMIMA X 600 GR", "unidad": "KG"}, {"code": "400309", "name": "MAYONESA KARI", "unidad": "KG"}, {"code": "400795", "name": "MAYONESA KRAFT", "unidad": "UND"}, {"code": "400319", "name": "MOSTAZA DIJON EN FRASCO", "unidad": "UND"}, {"code": "400323", "name": "MOSTAZA GULDEN´S X 3060", "unidad": "KG"}, {"code": "400901", "name": "MOSTAZA HEINZ", "unidad": "KG"}, {"code": "400332", "name": "NUEZ DEL NOGAL", "unidad": "UND"}, {"code": "400336", "name": "NUEZ MOSCADA MOLIDA", "unidad": "UND"}, {"code": "400338", "name": "NUEZ PIGNOLIA", "unidad": "UND"}, {"code": "400340", "name": "NUTELA", "unidad": "KG"}, {"code": "200536", "name": "OPORTO DOS SANTOS", "unidad": "BT"}, {"code": "400341", "name": "OREGANO PICADO", "unidad": "KG"}, {"code": "400344", "name": "PANELON", "unidad": "KG"}, {"code": "400345", "name": "PANKO", "unidad": "KG"}, {"code": "400349", "name": "PAPRIKA HUNGARA", "unidad": "UND"}, {"code": "200269", "name": "PASTA BUCATINI DE CECCO 500 GR", "unidad": "UND"}, {"code": "212537", "name": "PASTA CAPELLINI 9 DE CECCO 500", "unidad": "UND"}, {"code": "400353", "name": "PASTA DE TOMATE FRUCO", "unidad": "UND"}, {"code": "212536", "name": "PASTA FETTUCCELLE 6 DE CECCO 50", "unidad": "UND"}, {"code": "400762", "name": "PASTA FUSILI SIN GLUTEN", "unidad": "KG"}, {"code": "212543", "name": "PASTA FUSILLI 34 DE CECCO 500 G", "unidad": "UND"}, {"code": "212538", "name": "PASTA LINGUINE 7 DE CECCO 500 G", "unidad": "UND"}, {"code": "400870", "name": "PASTA PACCHERO X 500 GRS", "unidad": "UND"}, {"code": "212544", "name": "PASTA PENNE RIGATE 41 DE CECCO", "unidad": "UND"}, {"code": "212542", "name": "PASTA RIGATONI 24 DE CECCO 500", "unidad": "UND"}, {"code": "400763", "name": "PASTA SPAGUETINI SIN GLUTEN", "unidad": "KG"}, {"code": "212539", "name": "PASTA SPAGUETTINI 11 DE CECCO 5", "unidad": "UND"}, {"code": "212705", "name": "PASTA ZITA DE CECCO 500 GR", "unidad": "UND"}, {"code": "400372", "name": "PIMIENTA NEGRA MOLIDA", "unidad": "KG"}, {"code": "400373", "name": "PIMIENTA PEPA NEGRA", "unidad": "KG"}, {"code": "400375", "name": "PIMIENTA ROJA EN HOJUELAS", "unidad": "UND"}, {"code": "400378", "name": "PISTACHO PELADO", "unidad": "KG"}, {"code": "202634", "name": "POLENTA INST DE CECCO 375GRS", "unidad": "UND"}, {"code": "400380", "name": "POLVO DE HORNEAR", "unidad": "KG"}, {"code": "400390", "name": "SAL", "unidad": "KG"}, {"code": "400394", "name": "SAL MARINA", "unidad": "KG"}, {"code": "400403", "name": "SALSA INGLESA FRUCO", "unidad": "UND"}, {"code": "400409", "name": "SALSA SOYA HIGH DARK", "unidad": "UND"}, {"code": "400417", "name": "SALSA TABASCO", "unidad": "UND"}, {"code": "400418", "name": "SALSA TERIYAKI", "unidad": "UND"}, {"code": "400773", "name": "SALSA TOMATE HEINZ", "unidad": "KG"}, {"code": "202270", "name": "SEMILLAS DE ENEBRO", "unidad": "KG"}, {"code": "300163", "name": "SEMOLA", "unidad": "KG"}, {"code": "400426", "name": "SPAGUETTI DORIA", "unidad": "UND"}, {"code": "400427", "name": "SPLENDA", "unidad": "CJ"}, {"code": "400428", "name": "SRIRACHA HOT", "unidad": "UND"}, {"code": "400431", "name": "SWEET CHILLI SAUCE", "unidad": "KG"}, {"code": "400432", "name": "SYRUP AUNT JEMINA", "unidad": "UND"}, {"code": "400434", "name": "SYRUP SABOR A MIEL", "unidad": "KG"}, {"code": "400883", "name": "TAJIN", "unidad": "KG"}, {"code": "212646", "name": "TE CHAI", "unidad": "KG"}, {"code": "108530", "name": "TE GENERICO MUNAY", "unidad": "KG"}, {"code": "212634", "name": "TE MATCHA", "unidad": "KG"}, {"code": "400820", "name": "TE VERDE MATCHA EN POLVO", "unidad": "KG"}, {"code": "400439", "name": "TINTURA DE CARAMELO X 650 G", "unidad": "UND"}, {"code": "201133", "name": "TOMATES EN LATA CASA RINALDI", "unidad": "UND"}, {"code": "200565", "name": "V. COCINA TINTO", "unidad": "CJ"}, {"code": "200594", "name": "V.COCINA BLANCO LITRO", "unidad": "CJ"}, {"code": "201134", "name": "VINAGRE BALSAMICO 5 LT", "unidad": "UND"}, {"code": "400450", "name": "VINAGRE BLANCO FRUCO", "unidad": "UND"}, {"code": "400453", "name": "VINAGRE DE VINO TINTO", "unidad": "L"}, {"code": "400454", "name": "VINAGRE VINO BLANCO", "unidad": "L"}]}];
-</script>
-<script src="inventario.js"></script>
-
+<body>
+<p>El inventario de cocina ahora está en una sola página: <a href="./">abrir el inventario</a>.</p>
+<script>location.replace('./');</script>
 </body>
 </html>
