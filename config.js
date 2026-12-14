@@ -4,6 +4,6 @@
 // SHEET_URL: enlace a la hoja, para el botón "Abrir hoja" (solo funciona para quien tenga acceso).
 // Mientras API_URL esté vacía, la página funciona sola (conteo en el dispositivo + Exportar Excel).
 window.ZK_CONFIG = {
-  API_URL: "",
+  API_URL: "https://script.google.com/macros/s/AKfycbxFkMe1T6z2odqQmoxuhP4p-2yqBd08caSof7sMe8qTeYLZH-APTh9dkiIFNJmNShYM/exec",
   SHEET_URL: "https://docs.google.com/spreadsheets/d/1aMp6Zanwd0KaMGSGvKD5EvUS-oAy9kvpJyA0qcPVvZQ/edit"
 };
